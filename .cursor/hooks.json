@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "hooks": {
+    "afterFileEdit": [
+      {
+        "type": "prompt",
+        "prompt": "Review the edited files and remind the agent to keep stack constraints, observability conventions, and migration discipline. Return concise additional context with concrete follow-up checks.",
+        "timeout": 10
+      }
+    ],
+    "beforeShellExecution": [
+      {
+        "type": "prompt",
+        "prompt": "Check if the shell command is potentially destructive (reset --hard, force push, mass delete, dropping databases). If risky, ask for confirmation; otherwise allow.",
+        "timeout": 10
+      }
+    ]
+  }
+}

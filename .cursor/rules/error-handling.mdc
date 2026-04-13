@@ -1,0 +1,9 @@
+# Error Handling
+
+- Backend:
+  - Return typed HTTP errors for user-caused issues.
+  - Keep a global exception filter for consistent JSON responses.
+  - Capture unhandled server errors in Sentry.
+- Frontend:
+  - Handle mutation and query errors with user-visible feedback (toast).
+  - Do not swallow errors silently.

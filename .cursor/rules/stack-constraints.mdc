@@ -1,0 +1,7 @@
+# Stack Constraints
+
+- Frontend stack is fixed: Next.js App Router, Tailwind CSS, shadcn/ui, React Hook Form, TanStack Query.
+- Backend stack is fixed: NestJS with TypeScript strict mode.
+- Data stack is fixed: PostgreSQL + Prisma.
+- Observability stack is fixed: Prometheus, Grafana, Loki, Sentry.
+- Do not introduce Redux, SWR, Sequelize, TypeORM, or alternative observability tools.

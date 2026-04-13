@@ -1,0 +1,11 @@
+# Observability Conventions
+
+- Metrics naming is snake_case and plural for counters:
+  - `scenario_runs_total`
+  - `scenario_run_duration_seconds`
+  - `http_requests_total`
+- Every scenario endpoint change must keep:
+  - structured JSON logs with `scenarioType`, `scenarioId`, `duration`, `error`.
+  - Prometheus updates for counters and histogram.
+  - Sentry capture for unhandled errors.
+- Logs must remain queryable in Loki with `{app="signal-lab"}`.

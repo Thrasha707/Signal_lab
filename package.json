@@ -1,0 +1,21 @@
+{
+  "name": "signal-lab",
+  "private": true,
+  "workspaces": [
+    "apps/frontend",
+    "apps/backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm --workspace @signal-lab/frontend run dev",
+    "dev:backend": "npm --workspace @signal-lab/backend run start:dev",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:frontend": "npm --workspace @signal-lab/frontend run build",
+    "build:backend": "npm --workspace @signal-lab/backend run build",
+    "lint": "npm --workspace @signal-lab/frontend run lint && npm --workspace @signal-lab/backend run lint",
+    "prisma:generate": "npm --workspace @signal-lab/backend run prisma:generate",
+    "prisma:migrate": "npm --workspace @signal-lab/backend run prisma:migrate",
+    "prisma:deploy": "npm --workspace @signal-lab/backend run prisma:deploy",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down"
+  }
+}

@@ -1,0 +1,6 @@
+# Prisma Patterns
+
+- Keep schema changes in `prisma/schema.prisma` only.
+- Create migration SQL under `prisma/migrations/*`.
+- Use Prisma Client via `PrismaService`; no raw SQL unless explicitly required.
+- Never add another ORM.

@@ -1,0 +1,9 @@
+node_modules
+apps/backend/node_modules
+apps/frontend/node_modules
+.next
+dist
+.git
+.cursor
+coverage
+*.log

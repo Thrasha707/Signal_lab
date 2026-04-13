@@ -1,0 +1,6 @@
+# Frontend Patterns
+
+- Use React Hook Form for all forms.
+- Use TanStack Query for server state (`useQuery` / `useMutation`).
+- Use shadcn/ui primitives for inputs, buttons, cards, badges, toast interactions.
+- Keep API calls in `src/lib/api.ts`.
